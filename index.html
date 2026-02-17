@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Ti ❤️</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <section class="contenedor">
+        <h1>Para el Amor de Mi Vida ❤️</h1>
+        <p class="mensaje">
+            Desde que llegaste a mi vida todo es más bonito.
+            Eres mi sonrisa favorita y mi razón de ser.
+        </p>
+
+        <button onclick="mostrarMensaje()">Haz clic aquí 💌</button>
+
+        <p id="sorpresa" class="oculto">
+            Tu dolor ❤️
+        </p>
+    </section>
+
+    <script>
+        function mostrarMensaje() {
+            document.getElementById("sorpresa").classList.toggle("oculto");
+        }
+    </script>
+
+</body>
+</html>
